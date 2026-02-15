@@ -1,0 +1,4 @@
+*.ovpn
+*.conf
+.vpn_icons/
+__pycache__/
